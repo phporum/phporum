@@ -1,2 +1,3 @@
-# phporum
+# PHPorum
+
 Application Repo
