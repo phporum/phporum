@@ -1,19 +1,20 @@
 {
-    "name": "webware/mezzio-bleeding-edge",
-    "description": "A custom Mezzio skeleton",
+    "name": "phporum/phporum",
+    "description": "Next generation forum software built with Mezzio and PHP 8.2+",
     "license": "BSD-3-Clause",
     "keywords": [
         "mezzio",
-        "custom skeleton"
+        "forum"
     ],
     "authors": [
         {
             "name": "Joey Smith",
             "email": "jsmith@webinertia.net",
-            "homepage": "https://github.com/tyrsson/mezzio-bleeding-edge/discussions",
+            "homepage": "https://github.com/phporum/phporum/discussions",
             "role": "Developer"
         }
     ],
+
     "require": {
         "php": "~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0",
         "laminas/laminas-component-installer": "^3.7",
